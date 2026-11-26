@@ -139,7 +139,7 @@ const skillGroups: Array<{
       "PostgreSQL",
       "SQL Server",
     ],
-    tools: ["Git", "GitHub", "Railway", "Vercel", "Beekeeper Studio"],
+    tools: ["Git", "GitHub", "Railway", "Vercel"],
   },
   {
     title: "Infraestrutura",
